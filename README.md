@@ -47,7 +47,7 @@ The **AWS Assume Role Plugin for Composer** allows you to assume an AWS IAM role
 You can install the plugin using Composer. Run the following command in your project's root directory:
 
 ```
-composer require --dev pj8/aws-assume-role-plugin
+composer require --dev shueisha-arts-and-digital/aws-assume-role-plugin
 ```
 
 After installation, ensure that Composer recognizes the plugin. You might need to enable it globally or within your project, depending on your setup.
@@ -187,7 +187,7 @@ This project is licensed under the [MIT License](LICENSE).
 プラグインはComposerを使用してインストールできます。プロジェクトのルートディレクトリで以下のコマンドを実行してください：
 
 ```
-composer require --dev pj8/aws-assume-role-plugin
+composer require --dev shueisha-arts-and-digital/aws-assume-role-plugin
 ```
 
 インストール後、Composerがプラグインを認識していることを確認してください。設定に応じて、グローバルまたはプロジェクト内で有効化が必要になる場合があります。

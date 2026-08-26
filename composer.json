@@ -1,5 +1,5 @@
 {
-    "name": "pj8/aws-assume-role-plugin",
+    "name": "shueisha-arts-and-digital/aws-assume-role-plugin",
     "license": "MIT",
     "type": "composer-plugin",
     "keywords": [
